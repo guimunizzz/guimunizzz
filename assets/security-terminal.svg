@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="244" viewBox="0 0 960 244" role="img" aria-labelledby="title desc">
+  <title id="title">Guilherme Muniz Claro — Security Operations, Blue Team and DFIR</title>
+  <desc id="desc">A dark green terminal-inspired profile header with the whoami command and Guilherme's professional focus.</desc>
+  <rect x="1" y="1" width="958" height="242" rx="12" fill="#0b1210" stroke="#34473d" stroke-width="2"/>
+  <path d="M13 2 H947 Q958 2 958 13 V41 H2 V13 Q2 2 13 2Z" fill="#151e19"/>
+  <path d="M2 41 H958" stroke="#34473d"/>
+  <g>
+    <circle cx="23" cy="21" r="5" fill="#d96c70"/>
+    <circle cx="40" cy="21" r="5" fill="#d8b269"/>
+    <circle cx="57" cy="21" r="5" fill="#6bad7b"/>
+  </g>
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+    <text x="480" y="26" font-size="13" fill="#a2b1a7" text-anchor="middle">guimunizzz@github:~</text>
+    <text x="37" y="78" font-size="18" fill="#87e0a5">$ whoami<tspan fill="#496257">_</tspan></text>
+    <text x="35" y="132" font-size="47" font-weight="700" fill="#ecf8ef">Guilherme Muniz Claro</text>
+    <text x="37" y="173" font-size="24" font-weight="500" fill="#87e0a5">Security Operations / Blue Team / DFIR</text>
+    <text x="37" y="211" font-size="17" fill="#a8b9ae">Detection Engineering · Security Automation · Software Development</text>
+  </g>
+</svg>
