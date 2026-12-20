@@ -1,70 +1,60 @@
-<div align="center">
+<p align="center">
+  <img src="assets/security-terminal.svg" width="960" alt="Guilherme Muniz Claro — Security Operations, Blue Team and DFIR; Detection Engineering, Security Automation and Software Development">
+</p>
 
-# Guilherme Muniz 👋
+<p align="center">
+  <a href="https://www.linkedin.com/in/guilherme-muniz-claro/">LinkedIn</a> ·
+  <a href="https://github.com/guimunizzz?tab=repositories">Repositories</a>
+</p>
 
-### Blue Team | Back-end | Security Operations
+## About me
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=900&size=24&pause=1000&color=A041E1&center=true&vCenter=true&width=700&lines=Bem-vindo+ao+meu+GitHub;Blue+Team+%7C+EDR%2FXDR+%7C+XSIAM;Node.js+%7C+TypeScript+%7C+Back-end" alt="Typing SVG" />
-</a>
+I work in **Security Operations (Blue Team)**, with a focus on threat detection, alert investigation, endpoint security and incident response. My background in software development helps me build integrations, automate repetitive workflows and approach security problems with an engineering mindset.
 
-<br><br>
+I am pursuing postgraduate studies in **Computer Forensics and Information Security** and developing my expertise in Digital Forensics and Incident Response (DFIR).
 
-![Blue Team](https://img.shields.io/badge/Blue%20Team-111827?style=for-the-badge&logo=shield&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=node.js&logoColor=3C873A)
-![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Security](https://img.shields.io/badge/Security-111827?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)
+## Technical focus
 
-</div>
+| Area | Focus & technologies |
+| --- | --- |
+| Security operations | Cortex XSIAM, Cortex XDR, Microsoft Defender XDR, Axonius |
+| Detection & investigation | XQL, KQL, MITRE ATT&CK, alert triage, threat hunting |
+| Security automation | SOAR playbooks, API integrations, Python, PowerShell |
+| Digital forensics (study) | Windows artifacts, event logs, registry analysis, memory forensics |
+| Software development | TypeScript, Node.js, React, PostgreSQL, Docker, Git |
 
----
+## Featured projects
 
-## 🚀 Sobre
+### [Vulnera](https://github.com/guimunizzz/Vulnera-TCC)
 
-Analista de Segurança da Informação com foco em **Blue Team**, **EDR/XDR**, **SOAR**, **vulnerabilidades** e **segurança de endpoints**.
+A collaborative, multi-tenant vulnerability management platform that brings together DAST, SAST/SCA and threat intelligence, from discovery to remediation tracking.
 
-Formado em **Análise e Desenvolvimento de Sistemas**, com base em **Node.js** e **TypeScript**, conectando desenvolvimento e segurança.
+My contributions focus on access control, B2B onboarding, team management, tenant isolation and Cloudflare Turnstile integration.
 
----
+`TypeScript` `React` `Node.js` `PostgreSQL` `Docker`
 
-## 🛠️ Stack
+### [Forensics Notes](https://github.com/guimunizzz/Forensics-Notes)
 
-<div align="center">
+A personal knowledge base on digital forensics and incident response covering Windows, Linux, memory analysis, network and email forensics, EDR investigations and MITRE ATT&CK.
 
-<img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,python,mysql,docker,dotnet,azure,aws,linux,bash,kali" />
+`DFIR` `Windows` `Linux` `Volatility` `Threat Intelligence`
 
-</div>
+### [Sec Analysis](https://github.com/guimunizzz/Analysis_Project)
 
----
+A Python and Streamlit tool for enriching and investigating IP addresses, hashes and domains through threat intelligence sources such as VirusTotal, AbuseIPDB, Shodan and GreyNoise.
 
-## 🎯 Foco atual
+`Python` `Streamlit` `REST APIs` `IOC Enrichment`
 
-- Operações de Blue Team
-- EDR / XDR / SOAR
-- Segurança de endpoints
-- Back-end com Node.js e TypeScript
+## Education
 
----
+- **Postgraduate studies in Computer Forensics and Information Security** — IPOG (ongoing)
+- **Degree in Systems Analysis and Development** — UNISAL
 
-## 📚 Estudos e certificações
+## Research interests
 
-- Certificações em tecnologias **Palo Alto**
-- Certificações em tecnologias **Microsoft**
-- Estudos em redes com foco em **CCNA**
-- Preparação para **DCPT**
+I am interested in the intersection of cybersecurity, software engineering and artificial intelligence, particularly:
 
----
+- Autonomous AI agents supporting SOC investigations and workflows
+- Detection engineering and security automation
+- Digital forensics and evidence-driven incident response
 
-## 🔎 Áreas de interesse
-
-- Threat Detection
-- Incident Response
-- Security Automation
-- APIs e back-end
-- Blue Team / Red Team
-
----
-
-<div align="center">
-  <img src="https://github.com/guimunizzz/guimunizzz/blob/output/github-snake-dark.svg" alt="snake animation" />
-</div>
